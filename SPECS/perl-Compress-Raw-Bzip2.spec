@@ -1,7 +1,7 @@
 Name:           perl-Compress-Raw-Bzip2
 Summary:        Low-level interface to bzip2 compression library
 Version:        2.074
-Release:        1%{?dist}
+Release:        2%{?dist}
 License:        GPL+ or Artistic
 Group:          Development/Libraries
 URL:            http://search.cpan.org/dist/Compress-Raw-Bzip2/
@@ -77,6 +77,9 @@ make test
 %{_mandir}/man3/Compress::Raw::Bzip2.3*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 2.074-2
+- Rebuild with enable hardening (bug #1636329)
+
 * Mon Feb 20 2017 Jitka Plesnikova <jplesnik@redhat.com> - 2.074-1
 - 2.074 bump
 
